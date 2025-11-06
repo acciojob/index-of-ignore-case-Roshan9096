@@ -1,5 +1,6 @@
 function indexOfIgnoreCase(s1, s2) {
-  // write your code here
+  // write your code hereif
+	return s1.indexOf(s2)
 }
 
 // Please do not change the code below
